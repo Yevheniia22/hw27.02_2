@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+.menu {
+  height: 100vh;
+  width: 60px;
+  background-color: skyblue;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+
+
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu li:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+
+
+.menu .icon {
+  font-size: 20px;
+  min-width: 30px;
+  text-align: center;
+}
+
+
+
+.menu .text {
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.menu:hover {
+  width: 200px;
+}
+
+.menu:hover .text {
+  opacity: 1;
+  transform: translateX(0);
+}
